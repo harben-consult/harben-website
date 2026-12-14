@@ -1,8 +1,10 @@
-:root{--navy:#173256;--navy-dark:#0E2240;--accent:#F48847;--grey:#8A8F99;--light:#E6E6E6;--white:#FFFFFF;--serif:Georgia,"Times New Roman",serif;--sans:Arial,Helvetica,sans-serif}
+:root{--navy:#173256;--accent:#F48847;--grey:#5C6370;--light:#E6E6E6;--white:#FFFFFF;--serif:Georgia,"Times New Roman",serif;--sans:Arial,Helvetica,sans-serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:var(--sans);color:var(--navy);background:var(--white);-webkit-font-smoothing:antialiased}
-a{color:var(--navy)}a:hover{color:var(--navy-dark)}
+a{color:var(--navy)}a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--navy);outline-offset:2px}
+.hero :focus-visible,.section.navy :focus-visible{outline-color:var(--white)}
 .wrap{max-width:1200px;margin:0 auto;padding:0 40px}
 .narrow{max-width:900px;margin:0 auto;padding:0 40px}
 .skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:16px;background:var(--white);padding:8px 12px;z-index:10}
@@ -44,7 +46,11 @@ a{color:var(--navy)}a:hover{color:var(--navy-dark)}
 .hero{background:var(--navy);color:var(--white)}
 .hero .wrap{padding-top:112px;padding-bottom:120px}
 .hero *{color:var(--white)}
-.rule{width:56px;height:4px;background:var(--accent);margin:0 0 36px}
+/* Signature (brand v5.4): 3px x 48px, 12px below the page heading, once per page */
+.rule{width:48px;height:3px;background:var(--accent);margin:0 0 32px}
+.h1.signed{margin-bottom:12px}
+.legal h1.signed{margin-bottom:12px}
+.legal .rule{margin-bottom:24px}
 .lead{margin:0 0 20px;max-width:720px;font-size:21px;line-height:1.6}
 .sublead{margin:0 0 44px;max-width:720px;font-size:17px;line-height:1.6}
 .buttons{display:flex;flex-wrap:wrap;gap:16px}
@@ -103,7 +109,7 @@ a{color:var(--navy)}a:hover{color:var(--navy-dark)}
 .table-wrap{overflow-x:auto;margin:8px 0 16px}
 .legal table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.55;min-width:560px}
 .legal th{text-align:left;font-weight:700;padding:12px 16px 12px 0;border-bottom:2px solid var(--navy);vertical-align:bottom}
-.legal td{padding:12px 16px 12px 0;border-bottom:1px solid var(--light);vertical-align:top}
+.legal td{padding:12px 16px 12px 0;border-bottom:1px solid var(--grey);vertical-align:top}
 .w24{width:24%}.w40{width:40%}.w42{width:42%}
 
 @media (max-width:860px){.nav a:not(.cta){display:none}}
