@@ -1,4 +1,4 @@
-:root{--navy:#173256;--accent:#F48847;--grey:#5C6370;--light:#E6E6E6;--white:#FFFFFF;--serif:Georgia,"Times New Roman",serif;--sans:Arial,Helvetica,sans-serif}
+:root{--navy:#173256;--accent:#F48847;--grey:#5C6370;--light:#EDF1F6;--white:#FFFFFF;--serif:Georgia,"Times New Roman",serif;--sans:Arial,Helvetica,sans-serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:var(--sans);color:var(--navy);background:var(--white);-webkit-font-smoothing:antialiased}
